@@ -6,7 +6,7 @@ readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
     "a2a-sdk[telemetry]>=0.3.0",
-    "google-adk>=1.7.0",
+    "google-adk>=1.28.1",
     "opentelemetry-api>=1.33.1",
     "opentelemetry-exporter-jaeger>=1.11.1",
     "opentelemetry-exporter-otlp>=1.33.1",
