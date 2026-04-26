@@ -12,6 +12,6 @@ dependencies = [
     "azure-identity>=1.15.0",
     "semantic-kernel>=1.33.0",
     "httpx>=0.25.0",
-    "python-dotenv>=1.0.0",
+    "python-dotenv>=1.2.2",
     "a2a-sdk>=0.2.7",
 ]
